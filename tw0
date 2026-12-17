@@ -1,0 +1,4 @@
+{
+  "version": "1.0.1",
+  "bin": "https://raw.githubusercontent.com/你的GitHub帳號/ESP32-OTA/main/firmware.bin"
+}
